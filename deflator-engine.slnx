@@ -6,6 +6,9 @@
   <Folder Name="/docker/">
     <File Path="docker/docker-compose.yaml" />
   </Folder>
+  <Folder Name="/docs/">
+    <File Path="readme.md" />
+  </Folder>
   <Project Path="src/Deflator.Api/Deflator.Api.csproj" Id="e354ee2f-8dce-4269-93f2-5df02f07b185" />
   <Project Path="src/Deflator.Domain/Deflator.Domain.csproj" Id="eb0111a9-5cb2-4b32-97fc-ec66a44f12e8" />
   <Project Path="src/Deflator.Infrastructure/Deflator.Infrastructure.csproj" Id="abc3a63d-6d5a-42a5-955f-12d6c025010c" />

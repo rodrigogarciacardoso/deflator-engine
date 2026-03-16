@@ -1,6 +1,3 @@
-Aqui está **um único README.md completo**, pronto para **copiar e colar direto no GitHub**.
-
-````markdown
 # Deflator API
 
 API responsável por retornar o **percentual de deflação de receita** utilizado no cálculo de score de vendas.
@@ -294,4 +291,3 @@ Sem impacto nos endpoints existentes.
 # Autor
 
 Projeto desenvolvido para arquitetura de **Rule Engine de deflação de receita com alta performance**.
-````
