@@ -1,0 +1,24 @@
+version: '3.9'
+
+services:
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: deflator_sql
+    environment:
+      SA_PASSWORD: "Your_password123"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    volumes:
+      - ./database:/docker-entrypoint-initdb.d
+
+  # api:
+  #   build: .
+  #   container_name: deflator_api
+  #   ports:
+  #     - "5000:8080"
+  #   depends_on:
+  #     - sqlserver
+  #   environment:
+  #     ConnectionStrings__Default: "Server=sqlserver;Database=DeflatorDB;User Id=sa;Password=Your_password123;TrustServerCertificate=True"
